@@ -1,8 +1,8 @@
 # HoloPet
 
 <p align="center">
-  <strong>基于 Tauri + Live2D Cubism 的《hololive Dreams》风格 Windows 桌面角色伴侣与独立资源导入工具</strong><br/>
-  <em>A Windows Live2D desktop companion inspired by hololive Dreams, built with Tauri, React, and a standalone PySide6 character importer.</em>
+  <strong>基于 Tauri 的 hololive Dreams Live2D 桌宠与角色导入工具。</strong><br/>
+  <em>hololive Dreams Windows Live2D desktop companion (Tauri + React) with a standalone PySide6 character importer.</em>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ### 核心特性
 
-- **原生多窗口桌面伴侣**：基于 Tauri + React + WebGL + Live2D Cubism，以独立透明窗口呈现 Live2D 角色、游戏风格活页控制面板、台词对话框与悬浮圆形按钮。
+- **原生多窗口桌面伴侣**：基于 Tauri + React + WebGL + Live2D Cubism，以独立透明窗口呈现 Live2D 角色、游戏活页控制面板、台词对话框与悬浮圆形按钮。
 - **高还原活页 UI 与角色主题**：还原角色专属配色、物理摆动挂件、原版按钮动画与音效；支持服装切换、分类语音浏览、官方角色/系统语音组合、口型同步、表情与图形性能调节。
 - **自定义组合 & 音频导入**：
   - **新增自定义组合**：在活页夹「组合」页直接选取动作、表情、本地语音文件与台词原文，创建属于自己的互动组合；无官方组合的角色还可指定「入场组合」。
@@ -82,8 +82,8 @@ holopet/
 
 ### Features
 
-- **Native Multi-Window Desktop Companion**: Built with Tauri, React, WebGL, and Live2D Cubism, rendering the Live2D character, game-style binder control panel, speech bubble, and floating action orbs as separate transparent native Windows windows.
-- **Game-Style Binder UI & Per-Character Themes**: Features per-character palettes, swinging binder key-charms, authentic UI animations & SFX, outfit switching, categorized voice browser, official combinations, lip-sync, and graphics controls.
+- **Native Multi-Window Desktop Companion**: Built with Tauri, React, WebGL, and Live2D Cubism, rendering the Live2D character, in-game binder control panel, speech bubble, and floating action orbs as separate transparent native Windows windows.
+- **In-Game Binder UI & Per-Character Themes**: Features per-character palettes, swinging binder key-charms, authentic UI animations & SFX, outfit switching, categorized voice browser, official combinations, lip-sync, and graphics controls.
 - **Custom Combinations & BGM Import**:
   - **Custom Combinations**: Create custom voice + motion + expression + subtitle combinations directly in the Binder's Combination tab, and assign an auto-play entry combination for characters without official sets.
   - **Custom BGM Import**: Import or replace local background music tracks per character in Sound settings with independent System / BGM / Voice volume sliders.
