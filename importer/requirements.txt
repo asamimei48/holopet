@@ -1,0 +1,8 @@
+PySide6>=6.8.0
+UnityPy>=1.22.0
+Pillow>=10.4.0
+numpy>=1.26.0
+pycryptodome>=3.20.0
+cridecoder>=0.1.0
+requests>=2.32.0
+pyinstaller>=6.10.0

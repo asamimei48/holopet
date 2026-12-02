@@ -1,0 +1,49 @@
+# Node / Vite / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+release/
+testbuild/
+
+# Python / Importer
+importer/.venv/
+importer/venv/
+importer/build/
+importer/dist/
+importer/*.spec
+importer_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Imported character runtime data (user-generated via standalone importer)
+# Keep folder structure & neutral default base theme 00000 in Git
+characters/[0-9][0-9][0-9][0-9][0-9]/
+characters/active.json
+model/[0-9][0-9][0-9][0-9][0-9]/
+theme/[0-9][0-9][0-9][0-9][0-9]/
+theme/active.json
+!theme/00000/
+
+# User custom data (voices, BGM, custom combinations)
+custom/*
+!custom/.gitkeep
+
+# Temporary / Logs / OS / IDE
+*.log
+*.part
+*.tmp
+*.bak
+.work-backups/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

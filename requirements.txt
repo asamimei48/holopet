@@ -1,0 +1,4 @@
+# HoloPet Python dependencies (standalone character importer & theme builder)
+# Install into importer/.venv via importer/start-importer.bat, or run:
+#   py -m pip install -r requirements.txt
+-r importer/requirements.txt

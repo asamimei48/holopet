@@ -1,0 +1,104 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "HoloPet",
+  "version": "0.1.0",
+  "identifier": "com.live2d.desktoppet",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1430",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "HoloPet",
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required",
+        "width": 500,
+        "height": 750,
+        "minWidth": 200,
+        "minHeight": 300,
+        "resizable": false,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": false
+      },
+      {
+        "label": "controls",
+        "parent": "main",
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required",
+        "title": "HoloPet",
+        "url": "index.html?controls",
+        "width": 2160,
+        "height": 1340,
+        "resizable": false,
+        "maximizable": false,
+        "visible": false,
+        "focus": false,
+        "decorations": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "theme": "Light",
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "shadow": false
+      },
+      {
+        "label": "dialogue",
+        "parent": "main",
+        "title": "HoloPet",
+        "url": "index.html?dialogue",
+        "width": 500,
+        "height": 160,
+        "resizable": false,
+        "maximizable": false,
+        "visible": false,
+        "focus": false,
+        "decorations": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required"
+      },
+      {
+        "label": "floating",
+        "parent": "main",
+        "title": "HoloPet Floating Controls",
+        "url": "index.html?floating",
+        "width": 69,
+        "height": 133,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "visible": false,
+        "focus": false,
+        "decorations": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required"
+      }
+    ],
+    "security": {
+      "assetProtocol": {
+        "enable": true,
+        "scope": []
+      },
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icons/icon.png",
+      "icons/character-avatar.ico"
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "ui_999_binder_ring_shadow": {
+    "name": "ui_999_binder_ring_shadow",
+    "file": "icons-and-other/ui_999_binder_ring_shadow.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": -195380103297904470,
+    "border": {
+      "x": 10.0,
+      "y": 0.0,
+      "z": 15.0,
+      "w": 0.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 25.0,
+      "height": 20.0
+    },
+    "pixels_per_unit": 100.0
+  },
+  "ui_999_binder_ring_base": {
+    "name": "ui_999_binder_ring_base",
+    "file": "panels/ui_999_binder_ring_base.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": 5013277596573924268,
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 92.0,
+      "height": 24.0
+    },
+    "pixels_per_unit": 100.0
+  },
+  "ui_999_binder_ring_gap": {
+    "name": "ui_999_binder_ring_gap",
+    "file": "icons-and-other/ui_999_binder_ring_gap.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": 2679781912534868338,
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 10.0,
+      "height": 20.0
+    },
+    "pixels_per_unit": 100.0
+  },
+  "ui_999_binder_ring_hole": {
+    "name": "ui_999_binder_ring_hole",
+    "file": "icons-and-other/ui_999_binder_ring_hole.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": -3584754534458883579,
+    "border": {
+      "x": 8.0,
+      "y": 8.0,
+      "z": 8.0,
+      "w": 8.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 16.0,
+      "height": 16.0
+    },
+    "pixels_per_unit": 100.0
+  },
+  "ui_999_base_r60_9s": {
+    "name": "ui_999_base_r60_9s",
+    "file": "panels/ui_999_base_r60_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": -7088011597757053842,
+    "border": {
+      "x": 120.00003051757812,
+      "y": 120.0,
+      "z": 120.0,
+      "w": 120.00003051757812
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 244.0,
+      "height": 244.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_binder_ring_gloss": {
+    "name": "ui_999_binder_ring_gloss",
+    "file": "icons-and-other/ui_999_binder_ring_gloss.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": -2733816521994867004,
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 92.0,
+      "height": 24.0
+    },
+    "pixels_per_unit": 100.0
+  },
+  "ui_999_outline_w4_r72_9s": {
+    "name": "ui_999_outline_w4_r72_9s",
+    "file": "panels/ui_999_outline_w4_r72_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 8203856192994931887,
+    "border": {
+      "x": 144.00001525878906,
+      "y": 144.0,
+      "z": 144.0,
+      "w": 144.00001525878906
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 292.0,
+      "height": 292.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_base_r56_9s": {
+    "name": "ui_999_base_r56_9s",
+    "file": "panels/ui_999_base_r56_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 7694075758536833033,
+    "border": {
+      "x": 112.0,
+      "y": 112.0,
+      "z": 112.0,
+      "w": 112.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 228.0,
+      "height": 228.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_outline_w6_r40_9s": {
+    "name": "ui_999_outline_w6_r40_9s",
+    "file": "panels/ui_999_outline_w6_r40_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 4516775172744065704,
+    "border": {
+      "x": 80.0,
+      "y": 80.0,
+      "z": 80.0,
+      "w": 80.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 164.0,
+      "height": 164.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_pattern_glitter": {
+    "name": "ui_999_pattern_glitter",
+    "file": "icons-and-other/ui_999_pattern_glitter.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\b2257aa649ca1aa6fb7b75e405610a47.bundle",
+    "path_id": 7652240446477201791,
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 434.0,
+      "height": 434.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_base_r4_9s": {
+    "name": "ui_999_base_r4_9s",
+    "file": "panels/ui_999_base_r4_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 2610011537782691000,
+    "border": {
+      "x": 8.0,
+      "y": 8.0,
+      "z": 8.0,
+      "w": 8.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 20.0,
+      "height": 20.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_base_r40_9s": {
+    "name": "ui_999_base_r40_9s",
+    "file": "panels/ui_999_base_r40_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 6639603230711293072,
+    "border": {
+      "x": 82.0,
+      "y": 82.0,
+      "z": 82.0,
+      "w": 82.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 164.0,
+      "height": 164.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_outline_w4_r60_9s": {
+    "name": "ui_999_outline_w4_r60_9s",
+    "file": "panels/ui_999_outline_w4_r60_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": -8604153123057906275,
+    "border": {
+      "x": 120.0,
+      "y": 120.0,
+      "z": 120.0,
+      "w": 120.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 244.0,
+      "height": 244.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_base_r72_9s": {
+    "name": "ui_999_base_r72_9s",
+    "file": "panels/ui_999_base_r72_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 2297630423361551198,
+    "border": {
+      "x": 144.0,
+      "y": 144.0,
+      "z": 144.0,
+      "w": 144.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 292.0,
+      "height": 292.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_outline_w4_r56_9s": {
+    "name": "ui_999_outline_w4_r56_9s",
+    "file": "panels/ui_999_outline_w4_r56_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": -2795350905534858548,
+    "border": {
+      "x": 112.0,
+      "y": 112.0,
+      "z": 112.0,
+      "w": 112.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 228.0,
+      "height": 228.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_binder_ring_base_gra_9s": {
+    "name": "ui_999_binder_ring_base_gra_9s",
+    "file": "panels/ui_999_binder_ring_base_gra_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e7f629315795970b8fbc94cf21766d2c.bundle",
+    "path_id": 7997183557580177046,
+    "border": {
+      "x": 0.0,
+      "y": 832.0,
+      "z": 0.0,
+      "w": 832.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 280.0,
+      "height": 1664.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_outline_w8_r56_9s": {
+    "name": "ui_999_outline_w8_r56_9s",
+    "file": "panels/ui_999_outline_w8_r56_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": -2202710995844359218,
+    "border": {
+      "x": 112.0,
+      "y": 112.0,
+      "z": 112.0,
+      "w": 112.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 228.0,
+      "height": 228.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_base_r32_9s": {
+    "name": "ui_999_base_r32_9s",
+    "file": "panels/ui_999_base_r32_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": 6023805289100090859,
+    "border": {
+      "x": 64.0,
+      "y": 64.0,
+      "z": 64.0,
+      "w": 64.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 132.0,
+      "height": 132.0
+    },
+    "pixels_per_unit": 200.0
+  },
+  "ui_999_outline_w4_r32_9s": {
+    "name": "ui_999_outline_w4_r32_9s",
+    "file": "panels/ui_999_outline_w4_r32_9s.png",
+    "bundle": "old\\hololiveDreams\\hololive-Dreams_Data\\StreamingAssets\\aa\\StandaloneWindows64\\e92796525f68146aaa1616f3362a2fbd.bundle",
+    "path_id": -8024614336808777509,
+    "border": {
+      "x": 64.0,
+      "y": 64.0,
+      "z": 64.0,
+      "w": 64.0
+    },
+    "rect": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 132.0,
+      "height": 132.0
+    },
+    "pixels_per_unit": 200.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "holopet",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test:unit": "node --test tests/",
+    "test": "node --test tests/",
+    "check": "node scripts/check_pose_layers.mjs && node scripts/check_pet_viewport.mjs && node scripts/check_binder_physics.mjs && node scripts/check_binder_projection.mjs && node scripts/check_theme_store.mjs && node scripts/check_wave_continuity.mjs && node scripts/check_common_ui_media.mjs && node scripts/check_pointer_drag.mjs",
+    "check:live": "node scripts/check_ui_motion.mjs && node scripts/check_wink.mjs && node scripts/check_eye_dynamics.mjs && node scripts/check_combinations.mjs && node scripts/check_bgm.mjs && node scripts/check_mio_touch_map.mjs && node scripts/check_binder_window.mjs",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "@tauri-apps/plugin-opener": "^2.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.63.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1"
+  }
+}

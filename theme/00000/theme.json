@@ -1,0 +1,1241 @@
+{
+  "id": "00000",
+  "characterId": "00000",
+  "name": "HoloPet 默认",
+  "windowIcon": "ui_999_ico_talent.png",
+  "palette": {
+    "color1": "#5FDCF0",
+    "color2": "#2F97FF",
+    "color3": "#3BADFF",
+    "color4": "#28C3FF",
+    "color5": "#00B2FF"
+  },
+  "colors": {
+    "accent": "#28C3FF",
+    "selector": "#2F97FF",
+    "text": "#292727",
+    "white": "#FFFFFF"
+  },
+  "selection": {
+    "button": "button-white",
+    "circle": "circle-white",
+    "slider": "slider-live"
+  },
+  "header": {
+    "source": "CharacterMotifTitleView/WaveBase",
+    "width": 968,
+    "height": 238,
+    "rotationDegrees": 8,
+    "thickness": 200.0,
+    "opacity": 0.7803921699523926,
+    "color": "#28C3FF",
+    "duration": 4,
+    "directorWrapMode": 2,
+    "loopCount": -1,
+    "vertices": [
+      {
+        "start": {
+          "x": -1200.0,
+          "y": 100.0
+        },
+        "end": {
+          "x": -900.0,
+          "y": 300.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": -900.0,
+          "y": 185.6999969482422
+        },
+        "end": {
+          "x": -300.0,
+          "y": 0.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": -600.0,
+          "y": 150.0
+        },
+        "end": {
+          "x": 0.0,
+          "y": 100.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": -300.0,
+          "y": 0.0
+        },
+        "end": {
+          "x": 300.0,
+          "y": 70.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": 0.0,
+          "y": 100.0
+        },
+        "end": {
+          "x": 560.0,
+          "y": 230.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": 300.0,
+          "y": 70.0
+        },
+        "end": {
+          "x": 827.4000244140625,
+          "y": 243.6999969482422
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": 560.0,
+          "y": 230.0
+        },
+        "end": {
+          "x": 2996.0,
+          "y": 939.0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 500.0
+      },
+      {
+        "start": {
+          "x": 850.0,
+          "y": 730.0
+        },
+        "end": {
+          "x": 3189.0,
+          "y": -399.6000061035156
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "radius": 0.0
+      }
+    ],
+    "grouping": "hololive Dreams",
+    "name": "HoloPet"
+  },
+  "headerViewport": {
+    "offsetX": 360,
+    "offsetY": -50
+  },
+  "assetBase": "/theme/00000/assets/",
+  "derivedBase": "/theme/00000/derived/",
+  "font": {
+    "jp": "TT-RoGSanSrfStdN-Bd.ttf",
+    "cjk": "NotoSansSCTC-ExtraBold.ttf",
+    "kr": "NotoSansKR-Black-Subset.ttf",
+    "header": "LINESeedSans_A_XBd.ttf"
+  },
+  "motif": "ui_999_ico_talent.png",
+  "icons": {
+    "menu": "ui_999_ico_menu",
+    "close": "ui_999_ico_cancel",
+    "move": "ui_999_ico_arrow_move",
+    "select": "ui_999_ico_chevron"
+  },
+  "slices": {
+    "ui_999_base_r44_9s": {
+      "border": {
+        "x": 88.0,
+        "y": 88.0,
+        "z": 88.0,
+        "w": 88.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_outline_w6_r44_9s": {
+      "border": {
+        "x": 88.00000762939453,
+        "y": 88.0,
+        "z": 88.00000762939453,
+        "w": 88.00000762939453
+      },
+      "ppu": 200.0
+    },
+    "ui_999_shadow_btn_r44_9s": {
+      "border": {
+        "x": 104.0,
+        "y": 112.0,
+        "z": 104.0,
+        "w": 96.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_base_r48_9s": {
+      "border": {
+        "x": 96.0,
+        "y": 96.0,
+        "z": 96.0,
+        "w": 96.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_outline_w4_r48_9s": {
+      "border": {
+        "x": 96.0,
+        "y": 96.0,
+        "z": 96.0,
+        "w": 96.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_base_r36_9s": {
+      "border": {
+        "x": 72.0,
+        "y": 72.0,
+        "z": 72.0,
+        "w": 72.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_base_r28_9s": {
+      "border": {
+        "x": 56.0,
+        "y": 56.0,
+        "z": 56.0,
+        "w": 56.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_outline_w5_r28_9s": {
+      "border": {
+        "x": 56.0,
+        "y": 56.000003814697266,
+        "z": 56.000003814697266,
+        "w": 56.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_shadow_b8_a35_r28_9s": {
+      "border": {
+        "x": 72.0,
+        "y": 72.0,
+        "z": 72.0,
+        "w": 72.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_base_r24_9s": {
+      "border": {
+        "x": 48.0,
+        "y": 48.0,
+        "z": 48.0,
+        "w": 48.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_outline_w3_r24_9s": {
+      "border": {
+        "x": 48.000003814697266,
+        "y": 48.0,
+        "z": 48.000003814697266,
+        "w": 48.000003814697266
+      },
+      "ppu": 200.0
+    },
+    "ui_999_shadow_b8_a35_r24_9s": {
+      "border": {
+        "x": 64.0,
+        "y": 64.0,
+        "z": 64.0,
+        "w": 64.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_menu": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_cancel": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_arrow_move": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_expand_arrows": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_setting": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_chevron": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_ico_caret": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_1row_base_wh_9s": {
+      "border": {
+        "x": 174.0,
+        "y": 112.0,
+        "z": 174.0,
+        "w": 112.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_1row_outline_9s": {
+      "border": {
+        "x": 174.0,
+        "y": 112.0,
+        "z": 174.0,
+        "w": 112.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_2row_base_9s": {
+      "border": {
+        "x": 226.0,
+        "y": 160.0,
+        "z": 226.0,
+        "w": 160.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_2row_outline_9s": {
+      "border": {
+        "x": 226.0,
+        "y": 160.0,
+        "z": 226.0,
+        "w": 160.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_3row_base_wh_9s": {
+      "border": {
+        "x": 258.0,
+        "y": 200.0,
+        "z": 258.0,
+        "w": 200.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_3row_outline_9s": {
+      "border": {
+        "x": 258.0,
+        "y": 200.0,
+        "z": 258.0,
+        "w": 200.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_mini_1row_base_wh_9s": {
+      "border": {
+        "x": 109.0,
+        "y": 0.0,
+        "z": 109.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_mini_2row_base_wh_9s": {
+      "border": {
+        "x": 145.0,
+        "y": 0.0,
+        "z": 145.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_name_base_wh_9s": {
+      "border": {
+        "x": 66.0,
+        "y": 42.0,
+        "z": 66.0,
+        "w": 42.0
+      },
+      "ppu": 200.0
+    },
+    "ui_999_serif_triangle_wh": {
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "ppu": 200.0
+    }
+  },
+  "controlHeight": 52.8,
+  "notes": [
+    "Neutral default HoloPet theme using hololive Dreams built-in non-character blue accent (#28C3FF).",
+    "Contains only shared game UI sprites, fonts and prefab geometry; zero character-specific artwork."
+  ],
+  "colorSlots": {
+    "accent": "color4",
+    "selector": "color2",
+    "circle": "color4"
+  },
+  "selectorHeight": 57.6,
+  "circleSize": 52.8,
+  "menuIconSize": 25.2,
+  "moveIconSize": 33.6,
+  "selectorArrowColor": "#62628E",
+  "buttonMotif": "img_chr_motif_icon_light_main_00000.png",
+  "confirmedChoices": {
+    "circle": "C1 geometry; opaque white with default game blue (#28C3FF) outline and icons",
+    "slider": "D1 geometry with default game blue (#28C3FF) accent",
+    "buttonMotif": "Transparent neutral motif (no character artwork)",
+    "motif": "Shared holomem icon (ui_999_ico_talent.png)"
+  },
+  "controlTypography": {
+    "fontSize": 19.2,
+    "lineHeight": 24,
+    "fontWeight": 400,
+    "horizontalPadding": 18
+  },
+  "actionMinWidth": 187.2,
+  "closeIconSize": 24,
+  "radio": {
+    "onIcon": "radio-on.png",
+    "offIcon": "ui_999_radio_check_off.png",
+    "size": 28.8,
+    "fontSize": 24,
+    "optionWidth": 117.6,
+    "gap": 16.8
+  },
+  "motion": {
+    "sources": {
+      "button": "0cedb7f98d2e1ad1e6570b1e3c0e8a21.bundle",
+      "dialogue": "356ad29a4f74989902c87d0ba433ffc8.bundle"
+    },
+    "press": {
+      "sourceTrack": "1736664707714910912",
+      "initial": 1.0,
+      "clips": [
+        {
+          "start": 0.0,
+          "duration": 0.03333333333333333,
+          "end": 0.8500000238418579,
+          "ease": "Linear"
+        }
+      ]
+    },
+    "release": {
+      "sourceTrack": "2187352054190049984",
+      "initial": 0.8500000238418579,
+      "clips": [
+        {
+          "start": 0.0,
+          "duration": 0.05,
+          "end": 1.100000023841858,
+          "ease": "OutQuad"
+        },
+        {
+          "start": 0.05,
+          "duration": 0.06666666666666667,
+          "end": 0.9800000190734863,
+          "ease": "InOutSine"
+        },
+        {
+          "start": 0.11666666666666667,
+          "duration": 0.06666666666666668,
+          "end": 1.0,
+          "ease": "InOutSine"
+        }
+      ]
+    },
+    "dialogueScale": {
+      "sourceTrack": "-2404163966248879123",
+      "initial": 0.8999999761581421,
+      "clips": [
+        {
+          "start": 0.0,
+          "duration": 0.13333333333333333,
+          "end": 1.0499999523162842,
+          "ease": "OutQuad"
+        },
+        {
+          "start": 0.13333333333333333,
+          "duration": 0.10000000000000003,
+          "end": 0.8999999761581421,
+          "ease": "InOutQuad"
+        },
+        {
+          "start": 0.2333333333333333,
+          "duration": 0.10000000000000003,
+          "end": 1.0,
+          "ease": "InOutQuad"
+        }
+      ]
+    },
+    "dialogueAlpha": {
+      "sourceTrack": "673586092357123053",
+      "initial": 0.0,
+      "clips": [
+        {
+          "start": 0.0,
+          "duration": 0.23333333333333334,
+          "end": 1.0,
+          "ease": "OutQuad"
+        }
+      ]
+    },
+    "text": {
+      "start": 0.13333333333333333,
+      "stagger": 0.019999999552965164,
+      "duration": 0.20000000298023224,
+      "ease": "Linear"
+    }
+  },
+  "binder": {
+    "source": "CharacterDetailScreen/PortalView/RightContainer/HistoryBinder",
+    "width": 660,
+    "height": 740,
+    "scale": 0.6,
+    "page": {
+      "x": 108,
+      "y": 12,
+      "width": 540,
+      "height": 716
+    },
+    "scrollbar": {
+      "trackWidth": 9.6,
+      "thumbWidth": 9.6,
+      "thumbRadius": 7.2,
+      "trackColor": "#FFFFFF",
+      "thumbColorSlot": "color2"
+    },
+    "textures": {
+      "Ring": "img_chr_key_ring_00000",
+      "Chain": "img_chr_key_chain_00000",
+      "Band": "img_chr_key_band_00000",
+      "Motif": "img_chr_motif_main_00000",
+      "CharacterBackImage": "img_chr_motif_bg_00000"
+    },
+    "innerPanel": {
+      "inset": 18.9,
+      "opacity": 0.65,
+      "outlineOpacity": 0.45,
+      "radius": 24,
+      "baseSprite": "ui_999_base_r40_9s",
+      "outlineSprite": "ui_999_outline_w6_r40_9s",
+      "insetY": 19.2
+    },
+    "content": {
+      "left": 68.4,
+      "right": 34.9,
+      "spineRight": 50.4,
+      "spineGap": 18,
+      "fade": 32,
+      "rightGap": 16,
+      "scrollbarGap": 16
+    },
+    "header": {
+      "top": 19.2,
+      "height": 178
+    },
+    "motion": {
+      "sources": {
+        "open": "95f60daca01d7f4ec7ba4f27047cfd5d.bundle",
+        "key": "1588a83628b1574c3309ae26f716af85.bundle"
+      },
+      "band": {
+        "sourceTrack": "-4473720079567454755",
+        "initial": 0,
+        "clips": [
+          {
+            "start": 0.0,
+            "duration": 0.2,
+            "end": -3.0,
+            "ease": "OutCubic"
+          },
+          {
+            "start": 0.2,
+            "duration": 0.20000000000033336,
+            "end": 2.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.40000000000033337,
+            "duration": 0.2,
+            "end": -1.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.6000000000003334,
+            "duration": 0.2,
+            "end": -0.0,
+            "ease": "InOutQuad"
+          }
+        ]
+      },
+      "chain": {
+        "sourceTrack": "1267090767423372765",
+        "initial": 0,
+        "clips": [
+          {
+            "start": 0.033333333333333326,
+            "duration": 0.2,
+            "end": -6.0,
+            "ease": "OutCubic"
+          },
+          {
+            "start": 0.23333333333333334,
+            "duration": 0.2,
+            "end": 6.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.43333333333333335,
+            "duration": 0.2,
+            "end": -1.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.6333333333333333,
+            "duration": 0.2,
+            "end": -0.0,
+            "ease": "InOutQuad"
+          }
+        ]
+      },
+      "motif": {
+        "sourceTrack": "-5950644984449958435",
+        "initial": 0,
+        "clips": [
+          {
+            "start": 0.08333333333333333,
+            "duration": 0.2,
+            "end": -6.0,
+            "ease": "OutCubic"
+          },
+          {
+            "start": 0.2833333333333333,
+            "duration": 0.19999999999999996,
+            "end": 4.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.4833333333333333,
+            "duration": 0.2,
+            "end": -2.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 0.6833333333333333,
+            "duration": 0.2,
+            "end": -0.0,
+            "ease": "InOutQuad"
+          }
+        ]
+      },
+      "idle": {
+        "duration": 1.6666666666666663,
+        "band": {
+          "start": 0,
+          "angle": 2
+        },
+        "chain": {
+          "start": 0.06666666666666667,
+          "angle": -2
+        },
+        "motif": {
+          "start": 0.13333333333333333,
+          "angle": 2
+        }
+      },
+      "physics": {
+        "gravity": 1800,
+        "damping": 2.6,
+        "maxAngle": 28,
+        "maxAcceleration": 6500,
+        "bandLength": 165,
+        "chainLength": 65,
+        "motifLength": 48
+      },
+      "opening": {
+        "slide": {
+          "sourceTrack": "2706557101351473048",
+          "initial": 300.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.4,
+              "end": 0.0,
+              "ease": "OutCubic"
+            }
+          ]
+        },
+        "rootZ": {
+          "sourceTrack": "2871561808021000088",
+          "initial": -21.700000762939453,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.4,
+              "end": 0.0,
+              "ease": "OutQuad"
+            }
+          ]
+        },
+        "backgroundY": {
+          "sourceTrack": "5469899203221688216",
+          "initial": 20.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.4,
+              "end": 0.0,
+              "ease": "OutCubic"
+            }
+          ]
+        },
+        "contentY": {
+          "sourceTrack": "-8433289900738900072",
+          "initial": 60.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.4,
+              "end": 0.0,
+              "ease": "OutCubic"
+            }
+          ]
+        },
+        "backgroundAlpha": {
+          "sourceTrack": "2235667427093024664",
+          "initial": 0.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.05,
+              "end": 1.0,
+              "ease": "OutQuad"
+            }
+          ]
+        },
+        "ringAlpha": {
+          "sourceTrack": "709068559706066840",
+          "initial": 0.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.05,
+              "end": 1.0,
+              "ease": "OutQuad"
+            }
+          ]
+        },
+        "spineAlpha": {
+          "sourceTrack": "-1406984553579114600",
+          "initial": 0.0,
+          "clips": [
+            {
+              "start": 0.0,
+              "duration": 0.05,
+              "end": 1.0,
+              "ease": "OutQuad"
+            }
+          ]
+        },
+        "geometry": {
+          "rootWidth": 642.0,
+          "height": 760.0,
+          "contentX": 115.0,
+          "contentWidth": 527.0,
+          "rootPivot": {
+            "x": 1.0,
+            "y": 0.5
+          },
+          "backgroundPivot": {
+            "x": 0.0,
+            "y": 0.5
+          },
+          "contentPivot": {
+            "x": 0.0,
+            "y": 0.5
+          }
+        },
+        "projection": {
+          "cameraFovDegrees": 60.0,
+          "referenceHeight": 1080.0,
+          "focalLengthUnits": 935.3074360871938,
+          "cameraOffsetFromRootPivot": [
+            -1009.56103515625,
+            53.73171244286034
+          ],
+          "depthScale": 1.0,
+          "coordinateSpace": "prefab-local"
+        }
+      }
+    },
+    "swingSpace": 160,
+    "animationSpace": {
+      "top": 320,
+      "right": 1340,
+      "bottom": 280
+    },
+    "middlePanel": {
+      "inset": 7.2,
+      "radius": 36,
+      "baseSprite": "ui_999_base_r60_9s",
+      "outlineSprite": "ui_999_outline_w4_r60_9s",
+      "pattern": "ui_999_pattern_glitter"
+    }
+  },
+  "dialogueName": "HoloPet",
+  "navigation": {
+    "source": "ParkMenuSmartphone/Footer",
+    "scale": 0.6,
+    "width": 379.2,
+    "height": 86.4,
+    "sourceWidth": 632,
+    "sourceHeight": 144,
+    "background": "navigation-footer.png",
+    "colorSlot": "color2",
+    "iconSize": 43.2,
+    "shadowSize": 54,
+    "fontSize": 14.4,
+    "outlineColor": "#FFFFFF",
+    "outlineOpacity": 0.3499999940395355,
+    "backgroundOpacity": 0.8500000238418579,
+    "lineHeight": 17.28,
+    "labelOpacity": 0.8500000238418579,
+    "characterIcon": "ui_999_ico_talent.png",
+    "characterShadow": "ui_999_ico_talent_shadow.png",
+    "dataIcon": "ui_999_ico_book_open_l.png",
+    "dataShadow": "ui_999_ico_book_open_l_shadow.png",
+    "dataLabel": "DATA",
+    "settingsIcon": "ui_999_ico_setting.png",
+    "settingsShadow": "ui_999_ico_setting_shadow.png",
+    "characterLabel": "ホロメン",
+    "settingsLabel": "オプション",
+    "iconTop": 10.56,
+    "labelTop": 58.56,
+    "slotWidth": 120,
+    "slotLeft": [
+      9.6,
+      129.6,
+      249.6
+    ],
+    "bottomGap": 9.6,
+    "contentGap": 9.6
+  },
+  "bodyTypography": {
+    "color": "#62628E",
+    "alpha": 1.0,
+    "titleAlpha": 0.75,
+    "noteAlpha": 0.550000011920929,
+    "outlineColor": "#FFFFFF",
+    "outlinePixels": 2.0,
+    "scale": 0.6
+  },
+  "characterPage": {
+    "columns": 3,
+    "scale": 0.6,
+    "source": "CharacterGridListCell / CharacterGridList",
+    "title": "holomem",
+    "subtitle": "たいせつな仲間たち",
+    "titleFontSize": 28.799999999999997,
+    "subtitleFontSize": 16.8,
+    "titleLetterSpacingEm": 0.04,
+    "titleLineHeight": 38.131201171875,
+    "titleTop": 39.0,
+    "subtitleTop": 15.0,
+    "subtitleLineHeight": 24.0,
+    "headerIcon": "ui_999_ico_talent.png",
+    "headerShadow": "ui_999_ico_talent_shadow.png",
+    "headerIconSize": 62.4,
+    "headerShadowSize": 78.0,
+    "headerIconTop": 14.399999999999999,
+    "headerShadowTop": 6.601409912109375,
+    "cellWidth": 105.6,
+    "cellHeight": 139.2,
+    "iconSize": 105.6,
+    "fontSize": 16.8,
+    "nameHeight": 24.0,
+    "nameTop": 115.19999999999999,
+    "gapX": 19.2,
+    "gapY": 19.2,
+    "paddingTop": 10.799999999999999,
+    "paddingBottom": 14.399999999999999,
+    "borderWidth": 3.5999999999999996,
+    "borderOpacity": 0.8509804010391235,
+    "shadow": "ui_999_shadow_b16y8_a35_r88_9s.png",
+    "shadowSlice": 204.0,
+    "shadowBorderWidth": 61.199999999999996,
+    "shadowWidth": 115.19999999999999,
+    "shadowHeight": 114.6,
+    "shadowLeft": -4.8,
+    "shadowTop": 0,
+    "reveal": {
+      "duration": 0.20000000298023224,
+      "stagger": 0.029999999329447746,
+      "sourceEase": 27,
+      "ease": "OutBack",
+      "overshoot": 1.70158
+    }
+  },
+  "costumePage": {
+    "source": "CharacterDetailScreen/LiveCostumeView",
+    "scale": 0.6,
+    "columns": 4,
+    "header": {
+      "width": 412.8,
+      "height": 108.0,
+      "thumbnailSize": 96.0,
+      "textLeft": 105.6,
+      "textTop": 9.6,
+      "fontSize": 21.599999999999998,
+      "color": "#62628EFF",
+      "outlineWidth": 2.4,
+      "topGap": 18.0,
+      "separatorHeight": 9.6,
+      "separatorGap": 15.6,
+      "separator": [
+        {
+          "asset": "ui_999_img_kira_02_wh.png",
+          "color": "#62628E26",
+          "x": -201.6,
+          "y": -0.0,
+          "width": 9.6,
+          "height": 9.6
+        },
+        {
+          "asset": "ui_999_base_r3_9s.png",
+          "color": "#62628E26",
+          "x": -190.2,
+          "y": -0.0,
+          "width": 3.5999999999999996,
+          "height": 3.5999999999999996
+        },
+        {
+          "asset": "ui_999_base_r1_9s.png",
+          "color": "#62628E26",
+          "x": 0.0,
+          "y": -0.0,
+          "width": 367.2,
+          "height": 1.7999999999999998
+        },
+        {
+          "asset": "ui_999_base_r3_9s.png",
+          "color": "#62628E26",
+          "x": 190.2,
+          "y": -0.0,
+          "width": 3.5999999999999996,
+          "height": 3.5999999999999996
+        },
+        {
+          "asset": "ui_999_img_kira_02_wh.png",
+          "color": "#62628E26",
+          "x": 201.6,
+          "y": -0.0,
+          "width": 9.6,
+          "height": 9.6
+        }
+      ]
+    },
+    "costumeNames": {},
+    "cellWidth": 96.0,
+    "cellHeight": 96.0,
+    "gapX": 9.6,
+    "gapY": 14.399999999999999,
+    "paddingTop": 19.2,
+    "paddingBottom": 6.0,
+    "frameSize": 112.8,
+    "corners": [
+      {
+        "layer": "outline",
+        "asset": "ui_999_current_outline_wh_9s.png",
+        "color": "#62628E26",
+        "x": 2.4,
+        "y": 2.4,
+        "size": 24.00000457763672
+      },
+      {
+        "layer": "outline",
+        "asset": "ui_999_current_outline_wh_9s.png",
+        "color": "#2F97FFFF",
+        "x": 0.0,
+        "y": -0.0,
+        "size": 24.00000457763672
+      },
+      {
+        "layer": "base",
+        "asset": "ui_999_current_base_wh_9s.png",
+        "color": "#5FDCF0FF",
+        "x": 1.7999999999999998,
+        "y": 1.7999999999999998,
+        "size": 20.4
+      }
+    ],
+    "tracks": {
+      "base": {
+        "initial": 0,
+        "clips": [
+          {
+            "start": 0.0,
+            "duration": 0.26666666666666666,
+            "end": -2.0,
+            "ease": "OutQuad"
+          },
+          {
+            "start": 0.26666666666666666,
+            "duration": 0.23333333333333336,
+            "end": 2.0,
+            "ease": "InOutCubic"
+          },
+          {
+            "start": 0.5000000000000002,
+            "duration": 0.5333333333333333,
+            "end": -2.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 1.0333333333333332,
+            "duration": 0.2333333333333334,
+            "end": 2.0,
+            "ease": "InOutCubic"
+          },
+          {
+            "start": 1.2666666666666666,
+            "duration": 0.26666666666666666,
+            "end": 0.0,
+            "ease": "InQuad"
+          }
+        ]
+      },
+      "outline": {
+        "initial": 0,
+        "clips": [
+          {
+            "start": 0.0,
+            "duration": 0.26666666666666666,
+            "end": -2.0,
+            "ease": "OutQuad"
+          },
+          {
+            "start": 0.26666666666666666,
+            "duration": 0.23333333333333336,
+            "end": 2.0,
+            "ease": "InOutCubic"
+          },
+          {
+            "start": 0.5000000000000002,
+            "duration": 0.5333333333333333,
+            "end": -2.0,
+            "ease": "InOutQuad"
+          },
+          {
+            "start": 1.0333333333333332,
+            "duration": 0.2333333333333334,
+            "end": 2.0,
+            "ease": "InOutCubic"
+          },
+          {
+            "start": 1.2666666666666666,
+            "duration": 0.26666666666666666,
+            "end": 0.0,
+            "ease": "InQuad"
+          }
+        ]
+      }
+    },
+    "assets": {
+      "back": "ui_999_base_r56_9s.png",
+      "base": "ui_999_base_r44_9s.png",
+      "outline": "ui_999_outline_w6_r44_9s.png",
+      "wearing": "ui_999_base_r24_9s.png",
+      "wearingOutline": "ui_999_outline_w4_r24_9s.png",
+      "wearingIcon": "ui_999_ico_tshirt.png",
+      "shadow": "ui_999_shadow_b8_a15_r44_9s.png",
+      "count": "ui_999_base_r20_9s.png"
+    },
+    "wearingColor": "#00B2FFFF",
+    "wearingSize": 28.799999999999997,
+    "wearingOffset": 4.8,
+    "wearingIconSize": 18.0,
+    "entryIconSize": 28.799999999999997,
+    "countWidth": 44.4,
+    "countHeight": 24.0,
+    "countFontSize": 15.6,
+    "countColor": "#62628E26",
+    "shadowInset": 4.8,
+    "entryLabelLeft": 45.6,
+    "entryIconLeft": 12.6,
+    "slices": {
+      "back": {
+        "slice": [
+          112.0,
+          112.0,
+          112.0,
+          112.0
+        ],
+        "width": [
+          33.6,
+          33.6,
+          33.6,
+          33.6
+        ]
+      },
+      "base": {
+        "slice": [
+          88.0,
+          88.0,
+          88.0,
+          88.0
+        ],
+        "width": [
+          26.4,
+          26.4,
+          26.4,
+          26.4
+        ]
+      },
+      "outline": {
+        "slice": [
+          88.00000762939453,
+          88.00000762939453,
+          88.0,
+          88.00000762939453
+        ],
+        "width": [
+          26.40000228881836,
+          26.40000228881836,
+          26.4,
+          26.40000228881836
+        ]
+      },
+      "wearing": {
+        "slice": [
+          48.0,
+          48.0,
+          48.0,
+          48.0
+        ],
+        "width": [
+          14.399999999999999,
+          14.399999999999999,
+          14.399999999999999,
+          14.399999999999999
+        ]
+      },
+      "wearingOutline": {
+        "slice": [
+          48.000003814697266,
+          48.000003814697266,
+          48.0,
+          48.0
+        ],
+        "width": [
+          14.40000114440918,
+          14.40000114440918,
+          14.399999999999999,
+          14.399999999999999
+        ]
+      },
+      "shadow": {
+        "slice": [
+          104.0,
+          104.0,
+          104.0,
+          104.0
+        ],
+        "width": [
+          31.2,
+          31.2,
+          31.2,
+          31.2
+        ]
+      },
+      "count": {
+        "slice": [
+          40.0,
+          40.0,
+          40.0,
+          40.0
+        ],
+        "width": [
+          12.0,
+          12.0,
+          12.0,
+          12.0
+        ]
+      }
+    }
+  }
+}
